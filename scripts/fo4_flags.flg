@@ -1,0 +1,23 @@
+// Papyrus user flags for Fallout 4 (bit layout matches the game's VM).
+Flag Hidden 0
+Flag Conditional 1
+{
+  Script
+  Variable
+}
+Flag Default 2
+{
+  Script
+}
+Flag CollapsedOnRef 3
+{
+  Group
+}
+Flag CollapsedOnBase 4
+{
+  Group
+}
+Flag Mandatory 5
+{
+  Property
+}

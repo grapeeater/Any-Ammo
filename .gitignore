@@ -1,0 +1,28 @@
+# build output
+bin/
+obj/
+/build/
+/dist/
+*.pex
+*.esp
+*.esm
+*.esl
+*.ba2
+
+# never commit game data, decompiled vanilla scripts, or record dumps
+/ref/
+*.fos
+*.bak
+
+# tools and lab live outside the repo, but just in case
+/lab/
+/tools/champollion/
+*.zip
+*.7z
+
+# editors / OS
+.vs/
+.vscode/
+*.user
+Thumbs.db
+.DS_Store
