@@ -115,3 +115,13 @@ Scripts/AnyAmmo/Forms.pex
 
 Loose scripts need `bInvalidateOlderFiles=1` and `sResourceDataDirsFinal=` under `[Archive]` in
 `Fallout4Custom.ini`. Try it on a test save first.
+
+## License
+
+MIT, see [LICENSE](LICENSE). It covers this project's own source and documentation, not Fallout 4.
+Fallout 4 is a trademark of Bethesda Softworks LLC; this project is not affiliated with or endorsed
+by Bethesda.
+
+The plugin generator in `tools/` uses [Mutagen](https://github.com/Mutagen-Modding/Mutagen) as a
+NuGet dependency, and Mutagen is GPL-3.0. Its source here is MIT, but a compiled build of the
+generator that bundles Mutagen falls under GPL-3.0 terms if you redistribute it.
